@@ -1,7 +1,7 @@
 Welcome to the lokaverkefni_foritun wiki!
 þetta spil byggist á því að keppa í hrútaspili hver hrútur á 8 flokka sem varða útlit hans.
 Það er stokkur skift í tvent milli notenda og tölvu eða milli notenda og öðrum notenda, fer eftir hvað notandinn velur.
-Spilið er spilað þangað til að einn stokkur hefur enginn spil eftir.
+Spilið er spilað þangað til að einn stokkur hefur enginn spil eftir þetta spil er tölvugert top trumps spil með hrútum.
 
 Dagbók:
 
